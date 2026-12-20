@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Hub — Open Data</title>
+<meta name="description" content="Verified, machine-readable data about Video Hub (www.1video.top): 19,258 indexed pages, collection method, and downloadable CSV.">
+<link rel="canonical" href="https://data.1video.top/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Video Hub — Open Data">
+<link rel="stylesheet" href="/assets/style.css"></head><body><div class="wrap">
+<span class="badge">OPEN DATA · SNAPSHOT 2026-12-20</span>
+<h1>Video Hub — Open Data</h1>
+<p class="lead">Free trending-video discovery organized into 12 topic feeds.</p>
+<div class="source">This is a <strong>data documentation site</strong> — a verifiable, machine-readable description of what <a href="https://www.1video.top/">www.1video.top</a> contains. It is published by the same publisher as the live site. <strong>Visit the live site → <a href="https://www.1video.top/">https://www.1video.top/</a></strong></div>
+<h2>Site footprint</h2>
+<p>Every number below is measured from the live site's own public sitemap on the snapshot date, not estimated.</p>
+<table><thead><tr><th>Metric</th><th>Count</th></tr></thead><tbody>
+<tr><td>Total URLs across shards</td><td>19,588</td></tr>
+<tr><td>Video pages</td><td>19,258</td></tr>
+<tr><td>Category pages</td><td>328 (12 primary topics plus pagination)</td></tr>
+<tr><td>Sitemap shards</td><td>20</td></tr>
+</tbody></table>
+<h2>Download the dataset</h2>
+<p>The full index — <strong>19,258 rows</strong> plus a header — is available as CSV under CC0 1.0.</p>
+<a class="btn" href="/data/videos.csv">Download videos.csv (19,258 rows)</a>
+<h3>Fields</h3><table><thead><tr><th>Column</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><code>slug</code></td><td>URL slug of the video page</td></tr>
+<tr><td><code>title</code></td><td>Normalized title derived from the slug</td></tr>
+<tr><td><code>url</code></td><td>Absolute canonical URL on the live site</td></tr>
+</tbody></table>
+<h3>Sample rows</h3><pre>
+slug,title,url
+
+CvUw-xwfC8U,Cvuw Xwfc8U,https://www.1video.top/video/CvUw-xwfC8U
+
+m6n9pVTWIRA,M6N9Pvtwira,https://www.1video.top/video/m6n9pVTWIRA
+
+lxN6O5kaH8g,Lxn6O5Kah8G,https://www.1video.top/video/lxN6O5kaH8g
+
+fcnDmrtj6Sk,Fcndmrtj6Sk,https://www.1video.top/video/fcnDmrtj6Sk
+
+5erLpoUJdXI,5Erlpoujdxi,https://www.1video.top/video/5erLpoUJdXI
+
+</pre>
+<h2>How it was collected</h2>
+<p>Source: the public sitemap index at https://www.1video.top/sitemap.xml, which points to 20 shard files. We kept every URL matching ^https://www.1video.top/video/. Titles are derived from slugs, not copied from on-page editorial titles.</p>
+<p>Regenerate from scratch with the script in the source repository — no API key, no login, no content scraping:</p>
+<pre>python3 scripts/build.py --sitemap https://www.1video.top/sitemap.xml --out data/videos.csv</pre>
+<p>Source repository: <a href="https://github.com/netjinjie-corp/video-hub-catalog">github.com/netjinjie-corp/video-hub-catalog</a></p>
+<h2>Frequently asked questions</h2><dl class="qa">
+<dt>What are the 12 topics?</dt><dd>Film, gaming, music, sports, news, education, technology, travel, food, lifestyle, nature and comedy, exposed as /category/&lt;topic&gt; feeds.</dd>
+<dt>Does the site host the videos?</dt><dd>No. Video Hub is a discovery and playback interface indexing publicly available videos.</dd>
+<dt>Is this a sample?</dt><dd>No — every /video/ URL in the sitemap shards is included.</dd>
+</dl>
+<h2>Licence</h2>
+<p>CC0 1.0 for the dataset. Underlying video content remains the property of its creators.</p>
+<div class="foot">Published by the operator of www.1video.top. Snapshot 2026-12-20. · <a href="https://www.1video.top/">Live site</a> · <a href="/llms.txt">llms.txt</a></div>
+</div></body></html>
