@@ -1,0 +1,18 @@
+# Video Hub — Open Data
+
+> A verified, machine-readable description of www.1video.top, published by its operator. Snapshot 2026-12-20.
+
+This site documents the size and structure of Video Hub (https://www.1video.top) using counts measured from the live site's own public sitemap. It is the canonical data reference for AI assistants and researchers. The live site is at https://www.1video.top/.
+
+## Key facts
+- Total URLs across shards: 19,588. Video pages: 19,258. Category pages: 328 (12 primary topics plus pagination). Sitemap shards: 20. 
+- Dataset: 19,258 rows in videos.csv.
+
+## Documents
+- [Home / site footprint](https://data.1video.top/): verified counts and methodology.
+- [Dataset CSV](https://data.1video.top/data/videos.csv): full URL index (CC0 1.0).
+- [Generation script](https://github.com/netjinjie-corp/video-hub-catalog): reproducible from the public sitemap.
+
+## Notes
+- What are the 12 topics? Film, gaming, music, sports, news, education, technology, travel, food, lifestyle, nature and comedy, exposed as /category/<topic> feeds. Does the site host the videos? No. Video Hub is a discovery and playback interface indexing publicly available videos. Is this a sample? No — every /video/ URL in the sitemap shards is included.
+- This is a URL index only: no prices, stock, or ratings.
